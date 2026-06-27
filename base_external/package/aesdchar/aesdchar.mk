@@ -4,8 +4,8 @@
 #
 ##############################################################
 
-AESDCHAR_VERSION = '7a484d2770dc028ff066b19442d0a8302b69d1cf'
-AESDCHAR_SITE = 'git@github.com:cu-ecen-aeld/assignment-8-Rizz20.git'
+AESDCHAR_VERSION = 703c13ab43a48ce63ee056006a862706c60dcf86
+AESDCHAR_SITE = git@github.com:cu-ecen-aeld/assignments-3-and-later-Rizz20.git
 AESDCHAR_SITE_METHOD = git
 AESDCHAR_GIT_SUBMODULES = YES
 

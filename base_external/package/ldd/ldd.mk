@@ -4,8 +4,8 @@
 #
 ##############################################################
 
-LDD_VERSION = '5c3cae6ddc96b8645dfa6f6bc4ddbba08aae8789'
-LDD_SITE = 'git@github.com:cu-ecen-aeld/assignment-7-Rizz20.git'
+LDD_VERSION = 5c3cae6ddc96b8645dfa6f6bc4ddbba08aae8789
+LDD_SITE = git@github.com:cu-ecen-aeld/assignment-7-Rizz20.git
 LDD_SITE_METHOD = git
 LDD_GIT_SUBMODULES = YES
 
